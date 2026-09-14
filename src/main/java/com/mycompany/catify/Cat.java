@@ -11,17 +11,33 @@ package com.mycompany.catify;
  */
 public class Cat {
     
-    String condition;
-    String situation;
+    private String condition;
+    private String situation;
     
     public Cat(String kondisi, String situasi){
         this.condition = kondisi;
         this.situation = situasi;
     }
-   
-    public void tampilkanKondisi(){
+   public String getCondition(){
+           return condition;
+   }
+    public void setCondition(String condition){
+        if (condition == null || condition.trim().isEmpty()){
+            System.out.println("Kondisi Kucing tidak boleh kosong");
+        }else{
+            this.condition = condition;
+        }
+        }
+    public String getSituation(){
+        return situation;
+    }
+    public void setSituation(String Situation){
+        this.situation = situation;
+    }
+public void tampilkanKondisi(){
         System.out.println("Kondisi Kucing: " + condition);
         System.out.println("Situasi Kucing: " + situation);
     }
+}
         
-    }
+    
