@@ -9,9 +9,7 @@ package com.mycompany.catify;
  * @author LENOVO
  */
     public class Help extends Cat {
-
     private String lokasiDitemukan;
-
     public Help(String kondisi, String perilaku, String lokasiDitemukan) {
         super(kondisi, perilaku);
         this.lokasiDitemukan = lokasiDitemukan;
@@ -20,4 +18,8 @@ package com.mycompany.catify;
     public void tampilkanLokasi() {
         System.out.println("Lokasi ditemukan: " + lokasiDitemukan);
     }
+    @Override
+    public void lakukanTindakan() {
+    System.out.println("Membantu kucing yang membutuhkan");
 }
+    }

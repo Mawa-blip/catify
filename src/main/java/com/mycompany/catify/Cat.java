@@ -9,7 +9,7 @@ package com.mycompany.catify;
  *
  * @author LENOVO
  */
-public class Cat {
+public abstract class Cat {
     
     private String condition;
     private String situation;
@@ -31,13 +31,15 @@ public class Cat {
     public String getSituation(){
         return situation;
     }
-    public void setSituation(String Situation){
+    public void setSituation(String situation){
         this.situation = situation;
     }
 public void tampilkanKondisi(){
+   
         System.out.println("Kondisi Kucing: " + condition);
         System.out.println("Situasi Kucing: " + situation);
     }
+ public abstract void lakukanTindakan();
 }
         
     

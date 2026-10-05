@@ -4,12 +4,15 @@ public class Catify {
 
     public static void main(String[] args) {
 
-        Cat kucing1 = new Cat("Terluka", "Bisa didekati");
-
-        System.out.println(" Data Awal ");
+        Cat kucing1 = new Help(
+        "Terluka",
+        "Bisa didekati",
+        "Depan Kampus"
+        );
+        System.out.println(" DATA AWAL ");
         kucing1.tampilkanKondisi();
         
-        System.out.println("\n Getter ");
+        System.out.println("\n GETTER ");
         System.out.println("Kondisi: " + kucing1.getCondition());
         System.out.println("Situasi: " + kucing1.getSituation());
       
@@ -31,5 +34,19 @@ public class Catify {
 
         kucing2.tampilkanKondisi();
         kucing2.tampilkanLokasi();
+    System.out.println("\n POLYMORPHISM ");
+    Cat kucing3 = new Help(
+        "Terluka",
+        "Butuh bantuan",
+        "Taman"
+    );
+
+    Cat kucing4 = new Rescue(
+        "Parah",
+        "Harus segera diselamatkan"
+    );
+
+    kucing3.lakukanTindakan();
+    kucing4.lakukanTindakan();
     }
-}
+    }
