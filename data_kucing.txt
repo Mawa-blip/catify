@@ -1,0 +1,3 @@
+DATA KUCING CATIFY
+Kondisi: Sakit
+Situasi: Bisa didekati

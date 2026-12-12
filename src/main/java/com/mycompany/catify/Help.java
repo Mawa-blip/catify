@@ -22,4 +22,7 @@ package com.mycompany.catify;
     public void lakukanTindakan() {
     System.out.println("Membantu kucing yang membutuhkan");
 }
+    public String getLokasiDitemukan() {
+    return lokasiDitemukan;
+}
     }

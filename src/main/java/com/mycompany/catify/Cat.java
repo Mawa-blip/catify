@@ -9,7 +9,11 @@ package com.mycompany.catify;
  *
  * @author LENOVO
  */
-public abstract class Cat {
+import java.io.Serializable;
+
+public abstract class Cat implements Serializable {
+
+    private static final long serialVersionUID = 1L;
     
     private String condition;
     private String situation;
@@ -21,13 +25,19 @@ public abstract class Cat {
    public String getCondition(){
            return condition;
    }
-    public void setCondition(String condition){
-        if (condition == null || condition.trim().isEmpty()){
-            System.out.println("Kondisi Kucing tidak boleh kosong");
-        }else{
-            this.condition = condition;
-        }
-        }
+    
+public void setCondition(String condition)
+        throws KondisiKucingTidakValidException {
+
+    if (condition == null || condition.trim().isEmpty()) {
+        throw new KondisiKucingTidakValidException(
+            "Kondisi kucing tidak boleh kosong!"
+        );
+    } else {
+        this.condition = condition;
+    }
+}
+
     public String getSituation(){
         return situation;
     }
